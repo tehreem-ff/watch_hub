@@ -1,0 +1,25 @@
+<!doctype html>
+<html>
+  <head>
+    <title>Watch Hub</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+
+  <body>
+    <div class="overlay">
+      <h1>Continue Watching</h1>
+
+      <div class="input-area">
+        <input id="name" placeholder="Show name" />
+        <input id="url" placeholder="URL" />
+        <button onclick="addShow()">Add Show</button>
+      </div>
+
+      <input id="search" placeholder="Search shows..." onkeyup="render()" />
+
+      <div id="grid"></div>
+    </div>
+
+    <script src="app.js"></script>
+  </body>
+</html>
